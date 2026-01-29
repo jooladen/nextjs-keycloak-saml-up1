@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash",
+      "WebSearch",
+      "WebFetch(domain:github.com)"
+    ]
+  },
+  "outputStyle": "Learning",
+  "env": {
+    "_comment": "MCP Tool Search - 아래 수치는 %",
+    "ENABLE_TOOL_SEARCH" : "auto:9"
+  }
+}
